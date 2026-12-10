@@ -15,10 +15,11 @@ everything to an **SD card** with real-time timestamps.
 
 | | |
 |---|---|
-| Hardware | ✅ designed, first sample validated, all components automotive grade (AEC-Q100 / Q102) |
+| Hardware | ✅ designed, first sample validated |
 | −30 °C version | ✅ design done, **cold test at −30 °C passed** |
-| Production | 🏭 50 units ordered, **plus 100 more units ordered** |
-| Firmware `ZASS_MANTIS_115` | ✅ in this repository |
+| Production | 🏭 50 units ordered, plus 100 more units ordered |
+| **New revision `G0B1CBT3`** | 🏭 **100 units ordered** (parts changed for availability) · [hardware notes](docs/hardware.md) |
+| Firmware `ZASS_MANTIS_115` | ✅ in this repository, for the previous board · [changes needed for the new revision](docs/hardware.md#firmware-changes-needed-for-g0b1cbt3) |
 
 ## Features
 
@@ -48,14 +49,14 @@ everything to an **SD card** with real-time timestamps.
 | [Safety rules](docs/safety-rules.md) | the 8 rules, limits and delays |
 | [SD logging and clock](docs/sd-logging.md) | file formats, setting the time |
 | [Communication](docs/communication.md) | ports, speeds, CAN frames used |
-| [Hardware](docs/hardware.md) | MCU, display, board revisions |
+| [Hardware](docs/hardware.md) | board revisions, pin map, what changed |
 | [Firmware, tests, display project](docs/firmware.md) | modules, build, PC tests, regenerating the images |
 | [User guide (PDF, Turkish)](docs/ZASS-SMART-DISPLAY-Kullanim-Kilavuzu.pdf) | two-page guide for customers |
 
 ## Repository layout
 
 ```
-01_HARDWARE_ALTIUM/     Altium project (PCB1, PCB2), outputs
+01_HARDWARE_ALTIUM/     Altium project (G0B1CBT3 and PCB2 boards), outputs
 02_Firmware_STM32/      ZASS_MANTIS_115 firmware project + tests/
 04_DWIN_DISPLAY/        display project (DWIN_SET goes on the display's SD card) + generator/
 docs/                   documentation, screenshots, animation, user guide
@@ -68,3 +69,5 @@ BMS verisini CAN ya da UART'tan okur, ekranda gösterir, 8 güvenlik kuralından
 buzzer ile uyarır, ölçümleri ve olayları tarih-saatiyle SD karta yazar. **−30 °C soğuk testi geçildi;
 50 adetlik partiye ek olarak 100 adet daha sipariş verildi.** Müşteri kılavuzu:
 [PDF](docs/ZASS-SMART-DISPLAY-Kullanim-Kilavuzu.pdf).
+**Yeni kart revizyonu `G0B1CBT3`:** stoktaki parçalara göre güncellendi, 100 adet sipariş verildi; henüz
+test edilmedi ve yazılım uyarlaması gerektiriyor ([donanım notları](docs/hardware.md)).

@@ -67,6 +67,23 @@ GenerateClassCluster=0
 DocumentUniqueId=DTNIQWTX
 
 [Document2]
+DocumentPath=G0B1CBT3.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=MCXTOKNF
+
+[Document3]
 DocumentPath=PCB2.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -82,23 +99,6 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JMJATTVE
-
-[Document3]
-DocumentPath=PCB1.PcbDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=IWAXVGLE
 
 [Document4]
 DocumentPath=Job1.OutJob
@@ -168,139 +168,208 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JWTXSJAY
 
+[Document8]
+DocumentPath=ZASS_MANTIS.IntLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [GeneratedDocument1]
-DocumentPath=Project Outputs for ZASS_MANTIS\BOM\Bill of Materials-PCB2.xlsx
+DocumentPath=Project Outputs for ZASS_MANTIS\BOM\Bill of Materials-G0B1CBT3.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=BOM\Bill of Materials-ZASS_MANTIS.xlsx
+DocumentPath=Project Outputs for ZASS_MANTIS\BOM\Bill of Materials-PCB2.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for ZASS_MINTUS\BOM\Bill of Materials-ZASS_MINTUS.xlsx
+DocumentPath=BOM\Bill of Materials-ZASS_MANTIS.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=NC Drill\PCB1.DRR
+DocumentPath=Project Outputs for ZASS_MINTUS\BOM\Bill of Materials-ZASS_MINTUS.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.DRR
+DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\G0B1CBT3.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=GerberX2\PCB1.EXTREP
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=NC Drill\PCB1.LDP
+DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\G0B1CBT3.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.LDP
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Copper_Signal_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=GerberX2\PCB1.REP
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Copper_Signal_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=NC Drill\PCB1.TXT
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Legend_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.TXT
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Legend_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=GerberX2\PCB1_Copper_Signal_Bot.gbr
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Paste_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=GerberX2\PCB1_Copper_Signal_Top.gbr
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Paste_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=GerberX2\PCB1_Legend_Bot.gbr
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Profile.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=GerberX2\PCB1_Legend_Top.gbr
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Soldermask_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=GerberX2\PCB1_Paste_Bot.gbr
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\G0B1CBT3_Soldermask_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=GerberX2\PCB1_Paste_Top.gbr
+DocumentPath=NC Drill\PCB1.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=GerberX2\PCB1_Profile.gbr
+DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=GerberX2\PCB1_Soldermask_Bot.gbr
+DocumentPath=GerberX2\PCB1.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=GerberX2\PCB1_Soldermask_Top.gbr
+DocumentPath=NC Drill\PCB1.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.DRR
+DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2.EXTREP
+DocumentPath=GerberX2\PCB1.REP
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.LDP
+DocumentPath=NC Drill\PCB1.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2.REP
+DocumentPath=Project Outputs for ZASS_MINTUS\NC Drill\PCB1.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.TXT
+DocumentPath=GerberX2\PCB1_Copper_Signal_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Copper_Signal_Bot.gbr
+DocumentPath=GerberX2\PCB1_Copper_Signal_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Copper_Signal_Top.gbr
+DocumentPath=GerberX2\PCB1_Legend_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Legend_Bot.gbr
+DocumentPath=GerberX2\PCB1_Legend_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Legend_Top.gbr
+DocumentPath=GerberX2\PCB1_Paste_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument30]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Paste_Bot.gbr
+DocumentPath=GerberX2\PCB1_Paste_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument31]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Paste_Top.gbr
+DocumentPath=GerberX2\PCB1_Profile.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument32]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Profile.gbr
+DocumentPath=GerberX2\PCB1_Soldermask_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument33]
-DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Soldermask_Bot.gbr
+DocumentPath=GerberX2\PCB1_Soldermask_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument34]
+DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument35]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument36]
+DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument37]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument38]
+DocumentPath=Project Outputs for ZASS_MANTIS\NC Drill\PCB2.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument39]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Copper_Signal_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument40]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Copper_Signal_Top.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument41]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Legend_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument42]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Legend_Top.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument43]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Paste_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument44]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Paste_Top.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument45]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Profile.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument46]
+DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Soldermask_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument47]
 DocumentPath=Project Outputs for ZASS_MANTIS\GerberX2\PCB2_Soldermask_Top.gbr
 DItemRevisionGUID=
 

@@ -1,5 +1,7 @@
 # Firmware, tests and display project
 
+> The firmware here targets the previous board. See [Hardware](hardware.md) before using it on revision `G0B1CBT3`.
+
 ## Firmware modules
 
 All under `02_Firmware_STM32/ZASS_MANTIS_115/Core/`.

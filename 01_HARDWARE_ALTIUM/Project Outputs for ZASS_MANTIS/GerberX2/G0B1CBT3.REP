@@ -1,9 +1,9 @@
 *************************************************************
-FileName = PCB2.GBR
+FileName = G0B1CBT3.GBR
 AutoAperture = True
 *************************************************************
 Generating : Top Layer
-      File : PCB2_Copper_Signal_Top.gbr
+      File : G0B1CBT3_Copper_Signal_Top.gbr
 
     Adding Layer      : Top Layer
 
@@ -52,11 +52,19 @@ Used DCodes :
     D48
     D49
     D50
+    D51
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+    D58
 *************************************************************
 
 *************************************************************
 Generating : Bottom Layer
-      File : PCB2_Copper_Signal_Bot.gbr
+      File : G0B1CBT3_Copper_Signal_Bot.gbr
 
     Adding Layer      : Bottom Layer
 
@@ -64,16 +72,8 @@ Generating : Bottom Layer
 
 
 Used DCodes :
-    D16
-    D37
-    D38
-    D40
-    D41
-    D42
-    D43
-    D44
+    D10
     D45
-    D46
     D47
     D48
     D49
@@ -82,36 +82,38 @@ Used DCodes :
     D52
     D53
     D54
+    D55
+    D56
+    D57
+    D58
 *************************************************************
 
 *************************************************************
 Generating : Top Overlay
-      File : PCB2_Legend_Top.gbr
+      File : G0B1CBT3_Legend_Top.gbr
 
     Adding Layer      : Top Overlay
 
 
 Used DCodes :
-    D55
-    D56
-    D57
+    D59
+    D60
+    D61
 *************************************************************
 
 *************************************************************
 Generating : Bottom Overlay
-      File : PCB2_Legend_Bot.gbr
+      File : G0B1CBT3_Legend_Bot.gbr
 
     Adding Layer      : Bottom Overlay
 
 
 Used DCodes :
-    D56
-    D57
 *************************************************************
 
 *************************************************************
 Generating : Top Solder
-      File : PCB2_Soldermask_Top.gbr
+      File : G0B1CBT3_Soldermask_Top.gbr
 
     Adding Layer      : Top Solder
 
@@ -121,47 +123,54 @@ Generating : Top Solder
 
 
 Used DCodes :
-    D11
-    D13
-    D14
+    D12
     D15
-    D16
     D17
-    D21
+    D19
     D22
     D23
     D24
-    D26
+    D25
     D27
-    D28
-    D29
     D31
+    D32
     D33
     D34
-    D35
     D36
+    D37
+    D38
+    D39
     D40
     D41
+    D42
     D43
-    D44
-    D48
     D49
     D50
-    D58
-    D59
-    D60
-    D61
+    D51
+    D52
+    D54
+    D55
+    D56
     D62
     D63
     D64
     D65
     D66
     D67
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
+    D76
 *************************************************************
 
 *************************************************************
 Generating : Bottom Solder
-      File : PCB2_Soldermask_Bot.gbr
+      File : G0B1CBT3_Soldermask_Bot.gbr
 
     Adding Layer      : Bottom Solder
 
@@ -171,25 +180,20 @@ Generating : Bottom Solder
 
 
 Used DCodes :
-    D16
-    D40
-    D41
-    D43
-    D44
-    D48
     D49
     D50
-    D66
-    D67
-    D68
-    D69
-    D70
-    D71
+    D51
+    D52
+    D54
+    D55
+    D56
+    D75
+    D76
 *************************************************************
 
 *************************************************************
 Generating : Top Paste
-      File : PCB2_Paste_Top.gbr
+      File : G0B1CBT3_Paste_Top.gbr
 
     Adding Layer      : Top Paste
 
@@ -199,10 +203,10 @@ Generating : Top Paste
 
 
 Used DCodes :
-    D10
     D11
     D12
     D13
+    D14
     D15
     D16
     D17
@@ -219,17 +223,24 @@ Used DCodes :
     D28
     D29
     D30
-    D31
     D32
     D33
     D34
     D35
     D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
 *************************************************************
 
 *************************************************************
 Generating : Bottom Paste
-      File : PCB2_Paste_Bot.gbr
+      File : G0B1CBT3_Paste_Bot.gbr
 
     Adding Layer      : Bottom Paste
 
@@ -239,19 +250,14 @@ Generating : Bottom Paste
 
 
 Used DCodes :
-    D16
-    D51
-    D52
-    D53
-    D54
 *************************************************************
 
 *************************************************************
 Generating : Profile
-      File : PCB2_Profile.gbr
+      File : G0B1CBT3_Profile.gbr
 
 
 Used DCodes :
-    D72
+    D77
 *************************************************************
 

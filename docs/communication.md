@@ -1,5 +1,7 @@
 # Communication
 
+> This page describes the previous board and firmware v2.0. For revision `G0B1CBT3` see [Hardware](hardware.md).
+
 ```
 BMS ──CAN 250 kbit/s──▶┐
                        ├─▶ MANTIS ──UART 115200──▶ DWIN display
